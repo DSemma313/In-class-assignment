@@ -1,0 +1,120 @@
+/*Reset*/
+h3,
+h4,
+h5,
+p {
+    margin: 0;
+}
+
+/*Page*/
+body {
+    background-color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.product-card {
+    width: 800px;
+    height: 500px;
+    margin: 120px auto;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+}
+
+.left-img-col {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left-img-col img {
+    width: 85%;
+    height: auto;
+    object-fit: cover;
+}
+
+/*Right Info*/
+.right-info-col {
+    width: 55%;
+    padding: 20px;
+    box-sizing: border-box;
+    color: black;
+    display: flex;
+    flex-direction: column;
+}
+
+/*Text*/
+.right-info-col h3 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/*Info*/
+.right-info-col h5 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: lightgray;
+}
+
+.right-info-col p {
+    font-size: 14px;
+    padding-left: 50px;
+    margin-bottom: 20px;
+    max-width: 280px;
+}
+
+/*Colors*/
+.available-colors {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.black-color-container,
+.red-color-container,
+.white-color-container {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+
+.black-color-container {
+    background-color: black;
+}
+
+.red-color-container {
+    background-color: red;
+}
+
+.white-color-container {
+    background-color: beige;
+    border: 1px solid black;
+}
+
+/*Price & Button*/
+.price {
+    margin-top: auto;
+    /* pushes at the bottom */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 20px;
+}
+
+.price h4 {
+    font-size: 32px;
+}
+
+/*Button */
+.buy-btn {
+    width: 150px;
+    height: 40px;
+    background-color: black;
+    color: beige;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
